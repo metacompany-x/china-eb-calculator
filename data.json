@@ -1,18 +1,18 @@
 {
-  "bulletin": "2026-11",
-  "bulletinUrl": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-november-2026.html",
-  "updated": "2026-11-26",
+  "bulletin": "2026-12",
+  "bulletinUrl": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html",
+  "updated": "2026-12-20",
   "fad": {
     "EB1": "2023-08-01",
     "EB2": "2021-10-01",
     "EB3": "2022-01-22"
   },
   "velocityFrom": {
-    "bulletin": "2025-11",
+    "bulletin": "2025-12",
     "fad": {
-      "EB1": "2022-12-22",
-      "EB2": "2021-04-01",
-      "EB3": "2021-03-01"
+      "EB1": "2023-01-22",
+      "EB2": "2021-06-01",
+      "EB3": "2021-04-01"
     }
   }
 }
